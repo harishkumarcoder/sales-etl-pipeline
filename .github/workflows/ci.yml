@@ -1,0 +1,186 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  PYTHON_VERSION: "3.12"
+  PIP_DISABLE_PIP_VERSION_CHECK: "1"
+
+jobs:
+  lint:
+    name: Lint & format (ruff, sqlfluff, pre-commit hooks)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+      - run: pip install -r requirements-dev.txt
+      - name: ruff lint
+        run: ruff check --output-format=github .
+      - name: ruff format
+        run: ruff format --check .
+      - name: SQL lint (sqlfluff, postgres dialect)
+        run: sqlfluff lint sql/
+      - name: pre-commit hooks (yaml, whitespace, secrets scan, ...)
+        run: pre-commit run --all-files --show-diff-on-failure
+
+  security:
+    name: Security (gitleaks, bandit, pip-audit)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GITLEAKS_VERSION: "8.30.1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0 # full history, so the secret scan covers every commit
+      - name: Secret scan (gitleaks, whole git history, checksum-verified binary)
+        run: |
+          base="https://github.com/gitleaks/gitleaks/releases/download/v${GITLEAKS_VERSION}"
+          curl -sSfLO "$base/gitleaks_${GITLEAKS_VERSION}_linux_x64.tar.gz"
+          curl -sSfLO "$base/gitleaks_${GITLEAKS_VERSION}_checksums.txt"
+          sha256sum --check --ignore-missing "gitleaks_${GITLEAKS_VERSION}_checksums.txt"
+          tar -xzf "gitleaks_${GITLEAKS_VERSION}_linux_x64.tar.gz" gitleaks
+          ./gitleaks git . --redact --verbose
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+      - run: pip install -r requirements-dev.txt
+      - name: Static security analysis
+        run: bandit -c pyproject.toml -r sales_etl mock_api scripts
+      - name: Known vulnerabilities in pinned dependencies
+        run: pip-audit -r requirements.txt --progress-spinner off
+
+  test:
+    name: Tests (unit, integration, e2e) - Python ${{ matrix.python-version }}
+    needs: lint
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.12", "3.13"]
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: etl
+          POSTGRES_DB: sales_dw_test
+          # Throwaway CI database on the runner's private network: no password to manage or leak.
+          POSTGRES_HOST_AUTH_METHOD: trust
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U etl -d sales_dw_test"
+          --health-interval 5s --health-timeout 3s --health-retries 10
+    env:
+      TEST_DATABASE_URL: postgresql+psycopg2://etl@localhost:5432/sales_dw_test
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+      - run: pip install -r requirements-dev.txt
+      - name: Unit tests
+        run: pytest -m "not integration and not e2e"
+      - name: Integration tests (PostgreSQL)
+        run: pytest -m integration
+      - name: End-to-end tests (Prefect flow + HTTP API + PostgreSQL)
+        run: pytest -m e2e
+      - name: Full suite with coverage (fails under 90%)
+        run: |
+          pytest --cov --cov-report=term-missing --cov-report=xml --cov-fail-under=90
+          echo '### Coverage' >> "$GITHUB_STEP_SUMMARY"
+          python -c "import xml.etree.ElementTree as E; r=E.parse('coverage.xml').getroot(); print(f\"Line coverage: {float(r.get('line-rate'))*100:.1f}%\")" >> "$GITHUB_STEP_SUMMARY"
+
+  pipeline-smoke:
+    name: DWH smoke test (schema, ETL run, SQL data tests)
+    needs: lint
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: etl
+          POSTGRES_DB: sales_dw
+          POSTGRES_HOST_AUTH_METHOD: trust
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U etl -d sales_dw"
+          --health-interval 5s --health-timeout 3s --health-retries 10
+    env:
+      DATABASE_URL: postgresql+psycopg2://etl@localhost:5432/sales_dw
+      API_BASE_URL: http://127.0.0.1:8000
+      PREFECT_HOME: ${{ github.workspace }}/.prefect
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
+      - name: Create schema (twice, to prove the DDL is idempotent)
+        run: |
+          python -m sales_etl init-db
+          python -m sales_etl init-db
+      - name: Start the source API and generate 3 days of messy data
+        run: |
+          python mock_api/server.py > mock_api.log 2>&1 &
+          python scripts/generate_data.py --days 3 --orders-per-day 150
+          for i in $(seq 1 20); do curl -sf http://127.0.0.1:8000/health && break; sleep 1; done
+      - name: Run the pipeline
+        run: python -m sales_etl run
+      - name: Warehouse SQL data tests
+        run: python -m sales_etl validate
+      - name: Re-run is a no-op (incremental, hash-based file detection)
+        run: python -m sales_etl run | tee run2.log && grep -q "no_new_data" run2.log
+      - name: Report
+        if: always()
+        run: |
+          {
+            echo '### Pipeline runs'
+            echo '```'
+            psql "postgresql://etl@localhost:5432/sales_dw" -c "SELECT status, files_processed, rows_extracted, rows_rejected, rows_loaded FROM etl.pipeline_runs ORDER BY started_at"
+            psql "postgresql://etl@localhost:5432/sales_dw" -c "SELECT * FROM dw.v_daily_sales ORDER BY full_date"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+  docker:
+    name: Docker image build
+    needs: lint
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
+      - name: Build (not pushed)
+        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
+        with:
+          context: .
+          push: false
+          load: true
+          tags: sales-etl:ci
+      - name: Image runs and shows its CLI
+        run: docker run --rm sales-etl:ci --help
+      - name: docker-compose file is valid
+        run: cp .env.example .env && docker compose config --quiet

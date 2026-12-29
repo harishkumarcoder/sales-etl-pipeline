@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Tooling caches and reports
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.prefect/
+
+# Local configuration and secrets: never commit
+.env
+.env.*
+!.env.example
+
+# Pipeline working data (sample reference data is committed; daily drops and outputs are not)
+data/incoming/*.csv
+data/archive/*
+data/quarantine/*
+!data/**/.gitkeep
+*.log

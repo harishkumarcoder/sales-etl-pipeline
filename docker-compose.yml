@@ -1,0 +1,50 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: sales_dw_postgres
+    # Credentials come from .env (see .env.example); compose refuses to start without them.
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:?set POSTGRES_USER in .env}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: ${POSTGRES_DB:-sales_dw}
+    ports:
+      - "5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./docker/postgres-init.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  sales-api:
+    image: python:3.12-slim
+    container_name: sales_mock_api
+    working_dir: /app
+    command: python server.py
+    environment:
+      HOST: 0.0.0.0
+      PORT: 8000
+      # Set e.g. 0.2 to make 20% of requests fail with 503 and watch the retries work.
+      MOCK_API_FAILURE_RATE: "0"
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./mock_api:/app:ro
+
+  prefect-server:
+    # Scheduler + UI (http://localhost:4200). Keep the tag in step with the installed prefect client.
+    image: prefecthq/prefect:3.9.9-python3.12
+    container_name: prefect_server
+    command: prefect server start --host 0.0.0.0
+    environment:
+      PREFECT_UI_API_URL: http://localhost:4200/api
+    ports:
+      - "4200:4200"
+    volumes:
+      - prefect_data:/root/.prefect
+
+volumes:
+  pgdata:
+  prefect_data:

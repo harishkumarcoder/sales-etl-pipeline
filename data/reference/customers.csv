@@ -1,0 +1,411 @@
+customer_id,first_name,last_name,email,country,signup_date,segment
+C10000,Aarav,Patel,Aarav.Patel0@example.com,U.S.,2024-04-09,consumer
+C10001,Chloe,Sharma,Chloe.Sharma1@example.com,France,2024-02-08,corporate
+C10002,Aarav,Smith,Aarav.Smith2@example.com,CA,2025-05-04,consumer
+C10003,Liam,Rossi,Liam.Rossi3@example.com,deutschland,2023-03-07,Consumer
+C10004,Chloe,Sharma,Chloe.Sharma4@example.com,IN,2025-06-29,Consumer
+C10005,Ravi,Tanaka,Ravi.Tanaka5@example.com,usa,2023-04-07,consumer
+C10006,Kenji,Silva,Kenji.Silva6@example.com,fr,2023-06-20,corporate
+C10007,Zoe,Smith,Zoe.Smith7@example.com,DE,2025-01-15,corporate
+C10008,Omar,Tanaka,Omar.Tanaka8@example.com,india ,2024-05-21,Small Business
+C10009,Ana,Rossi,  ANA.ROSSI9@EXAMPLE.COM ,United States,2024-01-02,corporate
+C10010,Omar,Smith,Omar.Smith10@example.com,india ,2023-04-22,consumer
+C10011,Emma,Tanaka,not-an-email,U.S.,2023-05-10,Consumer
+C10012,Kenji,Brown,Kenji.Brown12@example.com,fr,2025-05-13,Small Business
+C10013,Zoe,Rossi,Zoe.Rossi13@example.com,deutschland,2023-07-18,consumer
+C10014,Noah,Tanaka,Noah.Tanaka14@example.com,DE,2023-02-23,corporate
+C10015,Ravi,Garcia,Ravi.Garcia15@example.com,usa,2024-11-16,corporate
+C10016,Noah,Müller,Noah.Müller16@example.com,deutschland,2023-08-19,Consumer
+C10017,Emma,Dubois,Emma.Dubois17@example.com,CA,2025-06-28,Consumer
+C10018,Chloe,Brown,Chloe.Brown18@example.com,UK,2023-09-13,Consumer
+C10019,Maya,Lee,Maya.Lee19@example.com,deutschland,2024-03-11,Consumer
+C10020,Aarav,Garcia,Aarav.Garcia20@example.com,UK,2024-07-07,corporate
+C10021,Ana,Müller,Ana.Müller21@example.com,IN,2025-05-07,Consumer
+C10022,emma,Lee,Emma.Lee22@example.com,GB,2024-05-01,corporate
+C10023,Noah,Tanaka,Noah.Tanaka23@example.com,fr,2023-11-12,consumer
+C10024,Zoe,Dubois,Zoe.Dubois24@example.com,United States,2023-08-07,corporate
+C10025,Chloe,Lee,  CHLOE.LEE25@EXAMPLE.COM ,United States,2025-07-15,corporate
+C10026,Sofia,Müller,Sofia.Müller26@example.com,IN,2023-06-23,consumer
+C10027,Emma,Rossi,Emma.Rossi27@example.com,IN,2024-05-25,corporate
+C10028,Maya,Brown,Maya.Brown28@example.com,fr,2023-12-01,Small Business
+C10029,Zoe,Müller,Zoe.Müller29@example.com,France,2023-09-03,Small Business
+C10030,Ravi,Silva,  RAVI.SILVA30@EXAMPLE.COM ,UK,2023-08-07,corporate
+C10031,Liam,Lee,Liam.Lee31@example.com,GB,2023-09-25,consumer
+C10032,Lucas,Dubois,Lucas.Dubois32@example.com,CA,2024-01-07,corporate
+C10033,Maya,Rossi,Maya.Rossi33@example.com,UK,2024-08-07,consumer
+C10034,Aarav,Rossi,Aarav.Rossi34@example.com,U.S.,2023-01-10,consumer
+C10035,Emma,Smith,Emma.Smith35@example.com,United States,2024-11-28,consumer
+C10036,Emma,Garcia,Emma.Garcia36@example.com,Germany,2025-08-01,Consumer
+C10037,Maya,Dubois,Maya.Dubois37@example.com,GB,2023-11-29,Consumer
+C10038,Lucas,Khan,Lucas.Khan38@example.com,U.S.,2025-08-08,corporate
+C10039,chloe,Müller,Chloe.Müller39@example.com,U.S.,2023-04-12,Small Business
+C10040,Aarav,Smith,Aarav.Smith40@example.com,India,2023-09-23,Small Business
+C10041,Lucas,Tanaka,Lucas.Tanaka41@example.com,Canada,2025-03-29,consumer
+C10042,Omar,Lee,Omar.Lee42@example.com,GB,2024-03-29,consumer
+C10043,Omar,Khan,Omar.Khan43@example.com,fr,2023-02-03,corporate
+C10044,Kenji,Smith,Kenji.Smith44@example.com,US,2024-10-06,Small Business
+C10045,Ana,Silva,Ana.Silva45@example.com,US,2023-09-05,Small Business
+C10046,Priya,Smith,Priya.Smith46@example.com,United States,2024-11-02,Consumer
+C10047,Zoe,Rossi,  ZOE.ROSSI47@EXAMPLE.COM ,U.S.,2024-07-25,consumer
+C10048,Kenji,Dubois,Kenji.Dubois48@example.com,Germany,2024-01-19,Small Business
+C10049,Omar,Rossi,Omar.Rossi49@example.com,US,2024-09-19,Consumer
+C10050,Aarav,Sharma,Aarav.Sharma50@example.com,india ,2023-01-27,Small Business
+C10051,Emma,Patel,  EMMA.PATEL51@EXAMPLE.COM ,IN,2025-02-11,Small Business
+C10052,Maya,Brown,  MAYA.BROWN52@EXAMPLE.COM ,France,2023-12-05,Small Business
+C10053,Chloe,Khan,Chloe.Khan53@example.com,united kingdom,2025-07-06,Consumer
+C10054,Emma,Rossi,Emma.Rossi54@example.com,IN,2023-09-22,consumer
+C10055,Omar,Rossi,Omar.Rossi55@example.com,CA,2024-06-07,consumer
+C10056,Kenji,Dubois,Kenji.Dubois56@example.com,deutschland,2025-03-10,consumer
+C10057,Zoe,Sharma,  ZOE.SHARMA57@EXAMPLE.COM ,GB,2025-02-02,Small Business
+C10058,Zoe,Tanaka,Zoe.Tanaka58@example.com,fr,2025-07-31,consumer
+C10059,Chloe,Sharma,Chloe.Sharma59@example.com,india ,2024-09-20,Consumer
+C10060,Chloe,Dubois,Chloe.Dubois60@example.com,UK,2025-07-01,Consumer
+C10061,Emma,Lee,Emma.Lee61@example.com,United States,2023-09-30,Small Business
+C10062,liam,Tanaka,Liam.Tanaka62@example.com,united kingdom,2023-04-05,consumer
+C10063,Noah,Dubois,Noah.Dubois63@example.com,DE,2025-02-10,Consumer
+C10064,Priya,Tanaka,Priya.Tanaka64@example.com,Canada,2024-08-28,Consumer
+C10065,Kenji,Smith,Kenji.Smith65@example.com,IN,2023-03-04,consumer
+C10066,Liam,Silva,Liam.Silva66@example.com,DE,2023-11-19,Consumer
+C10067,Liam,Müller,Liam.Müller67@example.com,fr,2024-12-22,Consumer
+C10068,Lucas,Brown,Lucas.Brown68@example.com,France,2024-07-18,consumer
+C10069,Priya,Müller,Priya.Müller69@example.com,United States,2023-10-22,Small Business
+C10070,maya,Khan,Maya.Khan70@example.com,india ,2023-12-02,corporate
+C10071,Noah,Sharma,Noah.Sharma71@example.com,Germany,2025-07-24,Consumer
+C10072,Aarav,Khan,Aarav.Khan72@example.com,usa,2025-08-07,consumer
+C10073,Kenji,Brown,Kenji.Brown73@example.com,IN,2025-04-07,Consumer
+C10074,Emma,Smith,Emma.Smith74@example.com,Canada,2024-09-30,consumer
+C10075,Zoe,Dubois,Zoe.Dubois75@example.com,DE,2025-09-04,Consumer
+C10076,Lucas,Patel,Lucas.Patel76@example.com,Canada,2024-08-05,Consumer
+C10077,Kenji,Silva,Kenji.Silva77@example.com,india ,2023-07-21,consumer
+C10078,Emma,Garcia,Emma.Garcia78@example.com,United States,2025-07-05,Small Business
+C10079,ana,Garcia,  ANA.GARCIA79@EXAMPLE.COM ,Germany,2024-02-19,Small Business
+C10080,Liam,Khan,Liam.Khan80@example.com,fr,2025-03-19,Consumer
+C10081,Lucas,Sharma,Lucas.Sharma81@example.com,fr,2023-10-04,corporate
+C10082,Kenji,Brown,Kenji.Brown82@example.com,DE,2025-01-12,consumer
+C10083,Maya,Brown,Maya.Brown83@example.com,UK,2024-01-17,consumer
+C10084,Emma,Dubois,Emma.Dubois84@example.com,US,2024-07-18,consumer
+C10085,Aarav,Sharma,Aarav.Sharma85@example.com,CA,2023-02-02,consumer
+C10086,Sofia,Rossi,Sofia.Rossi86@example.com,fr,2024-06-20,corporate
+C10087,Maya,Garcia,Maya.Garcia87@example.com,United States,2023-06-30,Small Business
+C10088,noah,Silva,Noah.Silva88@example.com,DE,2023-02-03,Small Business
+C10089,Maya,Smith,  MAYA.SMITH89@EXAMPLE.COM ,India,2023-09-28,Consumer
+C10090,Omar,Patel,Omar.Patel90@example.com,US,2023-05-06,corporate
+C10091,Priya,Tanaka,Priya.Tanaka91@example.com,Germany,2023-02-13,Small Business
+C10092,Maya,Khan,Maya.Khan92@example.com,GB,2023-10-10,consumer
+C10093,zoe,Rossi,Zoe.Rossi93@example.com,india ,2025-08-28,consumer
+C10094,Noah,Rossi,Noah.Rossi94@example.com,France,2023-11-20,corporate
+C10095,Zoe,Müller,Zoe.Müller95@example.com,DE,2024-02-03,corporate
+C10096,Liam,Sharma,Liam.Sharma96@example.com,usa,2024-08-30,Consumer
+C10097,Emma,Lee,Emma.Lee97@example.com,UK,2025-01-23,corporate
+C10098,Noah,Smith,Noah.Smith98@example.com,DE,2023-08-21,corporate
+C10099,Omar,Patel,Omar.Patel99@example.com,US,2023-10-07,consumer
+C10100,Maya,Sharma,Maya.Sharma100@example.com,fr,2023-11-19,corporate
+C10101,Ravi,Sharma,Ravi.Sharma101@example.com,deutschland,2025-01-04,consumer
+C10102,Noah,Tanaka,Noah.Tanaka102@example.com,UK,2023-08-17,Small Business
+C10103,priya,Khan,Priya.Khan103@example.com,fr,2023-01-11,corporate
+C10104,Emma,Khan,Emma.Khan104@example.com,deutschland,2024-03-17,consumer
+C10105,Noah,Sharma,Noah.Sharma105@example.com,US,2024-08-19,consumer
+C10106,Chloe,Tanaka,not-an-email,DE,2024-10-05,corporate
+C10107,Sofia,Smith,Sofia.Smith107@example.com,United States,2024-11-28,Consumer
+C10108,Ana,Sharma,Ana.Sharma108@example.com,CA,2024-12-02,corporate
+C10109,kenji,Lee,Kenji.Lee109@example.com,US,2023-04-09,corporate
+C10110,Ana,Brown,Ana.Brown110@example.com,IN,2024-09-08,corporate
+C10111,Ana,Dubois,Ana.Dubois111@example.com,U.S.,2025-05-07,Consumer
+C10112,Zoe,Tanaka,Zoe.Tanaka112@example.com,india ,2023-02-23,Small Business
+C10113,Omar,Patel,Omar.Patel113@example.com,US,2023-01-18,Consumer
+C10114,Emma,Garcia,Emma.Garcia114@example.com,United States,2024-09-27,corporate
+C10115,Kenji,Smith,  KENJI.SMITH115@EXAMPLE.COM ,india ,2024-10-23,corporate
+C10116,Noah,Dubois,Noah.Dubois116@example.com,India,2025-05-15,Small Business
+C10117,Zoe,Dubois,Zoe.Dubois117@example.com,India,2024-01-27,consumer
+C10118,Maya,Brown,Maya.Brown118@example.com,IN,2025-07-26,consumer
+C10119,Ana,Rossi,Ana.Rossi119@example.com,Canada,2023-12-28,Consumer
+C10120,maya,Khan,Maya.Khan120@example.com,usa,2024-07-28,consumer
+C10121,Priya,Sharma,Priya.Sharma121@example.com,France,2023-06-10,Small Business
+C10122,Chloe,Silva,Chloe.Silva122@example.com,india ,2025-09-18,Consumer
+C10123,Sofia,Tanaka,Sofia.Tanaka123@example.com,Germany,2024-05-19,Consumer
+C10124,Lucas,Smith,not-an-email,US,2023-03-04,corporate
+C10125,Emma,Sharma,Emma.Sharma125@example.com,IN,2024-08-28,Consumer
+C10126,Noah,Brown,Noah.Brown126@example.com,fr,2023-10-10,Consumer
+C10127,Noah,Silva,Noah.Silva127@example.com,india ,2023-11-26,Small Business
+C10128,Lucas,Garcia,Lucas.Garcia128@example.com,fr,2023-04-02,Small Business
+C10129,Liam,Brown,Liam.Brown129@example.com,usa,2024-03-15,corporate
+C10130,Sofia,Dubois,Sofia.Dubois130@example.com,deutschland,2025-05-11,consumer
+C10131,Ravi,Brown,Ravi.Brown131@example.com,U.S.,2023-11-06,consumer
+C10132,Kenji,Garcia,Kenji.Garcia132@example.com,US,2023-09-17,Small Business
+C10133,Omar,Sharma,Omar.Sharma133@example.com,India,2024-11-10,corporate
+C10134,Emma,Tanaka,Emma.Tanaka134@example.com,Canada,2024-02-23,Small Business
+C10135,Emma,Brown,Emma.Brown135@example.com,US,2025-07-02,Consumer
+C10136,Aarav,Patel,Aarav.Patel136@example.com,fr,2023-04-11,Small Business
+C10137,Zoe,Khan,Zoe.Khan137@example.com,GB,2025-07-01,consumer
+C10138,Priya,Khan,Priya.Khan138@example.com,usa,2023-03-24,consumer
+C10139,Omar,Tanaka,Omar.Tanaka139@example.com,india ,2025-06-18,Small Business
+C10140,Sofia,Patel,  SOFIA.PATEL140@EXAMPLE.COM ,UK,2024-06-28,Consumer
+C10141,Emma,Silva,Emma.Silva141@example.com,United States,2024-05-21,Consumer
+C10142,Ana,Patel,Ana.Patel142@example.com,india ,2023-10-19,Small Business
+C10143,Kenji,Müller,Kenji.Müller143@example.com,CA,2023-07-25,corporate
+C10144,Omar,Dubois,Omar.Dubois144@example.com,Germany,2025-02-01,consumer
+C10145,Priya,Sharma,  PRIYA.SHARMA145@EXAMPLE.COM ,fr,2023-11-30,corporate
+C10146,Maya,Smith,Maya.Smith146@example.com,Canada,2024-09-29,Small Business
+C10147,Zoe,Tanaka,Zoe.Tanaka147@example.com,fr,2024-11-27,corporate
+C10148,Priya,Brown,Priya.Brown148@example.com,CA,2023-02-10,Consumer
+C10149,Zoe,Khan,Zoe.Khan149@example.com,CA,2024-04-15,consumer
+C10150,Lucas,Dubois,Lucas.Dubois150@example.com,France,2025-06-28,Consumer
+C10151,Ana,Silva,Ana.Silva151@example.com,usa,2024-12-18,consumer
+C10152,kenji,Sharma,Kenji.Sharma152@example.com,DE,2025-01-13,corporate
+C10153,Liam,Müller,Liam.Müller153@example.com,deutschland,2025-02-06,corporate
+C10154,Kenji,Patel,Kenji.Patel154@example.com,usa,2023-09-08,Consumer
+C10155,Liam,Lee,Liam.Lee155@example.com,United States,2024-10-11,Consumer
+C10156,Zoe,Brown,Zoe.Brown156@example.com,UK,2024-05-21,Small Business
+C10157,Lucas,Brown,Lucas.Brown157@example.com,United States,2024-10-22,Small Business
+C10158,Ana,Lee,Ana.Lee158@example.com,DE,2023-03-06,Consumer
+C10159,Omar,Tanaka,Omar.Tanaka159@example.com,CA,2025-08-02,Small Business
+C10160,Ravi,Patel,Ravi.Patel160@example.com,GB,2024-10-18,consumer
+C10161,Aarav,Müller,Aarav.Müller161@example.com,DE,2025-01-13,corporate
+C10162,Noah,Tanaka,Noah.Tanaka162@example.com,usa,2025-06-21,corporate
+C10163,Lucas,Brown,Lucas.Brown163@example.com,GB,2023-07-14,Consumer
+C10164,Ravi,Lee,Ravi.Lee164@example.com,UK,2025-04-15,Consumer
+C10165,Zoe,Müller,Zoe.Müller165@example.com,deutschland,2025-09-21,Consumer
+C10166,Lucas,Müller,Lucas.Müller166@example.com,DE,2025-04-06,corporate
+C10167,Ravi,Garcia,Ravi.Garcia167@example.com,GB,2024-08-11,Consumer
+C10168,Emma,Garcia,Emma.Garcia168@example.com,IN,2024-11-14,Consumer
+C10169,Omar,Dubois,Omar.Dubois169@example.com,usa,2023-02-20,consumer
+C10170,Liam,Garcia,Liam.Garcia170@example.com,united kingdom,2024-05-28,Consumer
+C10171,Maya,Müller,Maya.Müller171@example.com,fr,2024-02-03,Small Business
+C10172,Emma,Lee,Emma.Lee172@example.com,GB,2024-03-08,Small Business
+C10173,Liam,Sharma,Liam.Sharma173@example.com,India,2024-10-16,consumer
+C10174,Chloe,Dubois,Chloe.Dubois174@example.com,Germany,2024-03-29,Consumer
+C10175,ana,Tanaka,Ana.Tanaka175@example.com,united kingdom,2024-10-09,consumer
+C10176,Omar,Tanaka,Omar.Tanaka176@example.com,France,2023-11-23,corporate
+C10177,Ana,Lee,Ana.Lee177@example.com,United States,2025-07-25,consumer
+C10178,Emma,Dubois,Emma.Dubois178@example.com,France,2025-09-17,consumer
+C10179,Noah,Patel,Noah.Patel179@example.com,deutschland,2024-05-07,Small Business
+C10180,Chloe,Müller,Chloe.Müller180@example.com,U.S.,2023-06-13,corporate
+C10181,Aarav,Khan,Aarav.Khan181@example.com,Germany,2025-04-15,corporate
+C10182,Zoe,Rossi,Zoe.Rossi182@example.com,usa,2024-12-14,Small Business
+C10183,Lucas,Patel,Lucas.Patel183@example.com,IN,2024-01-22,consumer
+C10184,Maya,Müller,Maya.Müller184@example.com,india ,2023-07-31,corporate
+C10185,Ravi,Patel,Ravi.Patel185@example.com,Canada,2025-04-10,consumer
+C10186,Zoe,Brown,Zoe.Brown186@example.com,U.S.,2024-08-19,corporate
+C10187,Lucas,Brown,Lucas.Brown187@example.com,deutschland,2023-08-15,Small Business
+C10188,Ravi,Rossi,Ravi.Rossi188@example.com,deutschland,2023-06-14,consumer
+C10189,Liam,Tanaka,Liam.Tanaka189@example.com,DE,2025-07-24,consumer
+C10190,Ana,Tanaka,Ana.Tanaka190@example.com,GB,2025-09-19,Consumer
+C10191,Ravi,Khan,Ravi.Khan191@example.com,IN,2023-07-27,consumer
+C10192,Emma,Müller,Emma.Müller192@example.com,Canada,2024-04-18,corporate
+C10193,Ravi,Smith,Ravi.Smith193@example.com,deutschland,2023-07-16,Small Business
+C10194,Noah,Sharma,Noah.Sharma194@example.com,United States,2023-12-15,consumer
+C10195,Zoe,Rossi,Zoe.Rossi195@example.com,GB,2025-08-27,Consumer
+C10196,Aarav,Sharma,Aarav.Sharma196@example.com,Germany,2023-01-26,Small Business
+C10197,Emma,Brown,Emma.Brown197@example.com,india ,2024-08-28,consumer
+C10198,Liam,Müller,Liam.Müller198@example.com,IN,2025-01-14,Small Business
+C10199,Zoe,Lee,Zoe.Lee199@example.com,fr,2024-07-01,consumer
+C10200,Aarav,Garcia,Aarav.Garcia200@example.com,india ,2025-05-09,consumer
+C10201,Omar,Sharma,Omar.Sharma201@example.com,CA,2025-08-19,Small Business
+C10202,Noah,Lee,Noah.Lee202@example.com,Germany,2025-09-22,corporate
+C10203,Zoe,Patel,Zoe.Patel203@example.com,India,2024-01-12,Consumer
+C10204,Zoe,Sharma,Zoe.Sharma204@example.com,deutschland,2024-01-10,Consumer
+C10205,Kenji,Tanaka,Kenji.Tanaka205@example.com,United States,2024-08-13,consumer
+C10206,Aarav,Silva,Aarav.Silva206@example.com,UK,2025-01-13,Small Business
+C10207,Kenji,Rossi,Kenji.Rossi207@example.com,UK,2024-11-19,corporate
+C10208,Priya,Patel,Priya.Patel208@example.com,deutschland,2024-10-09,Consumer
+C10209,Aarav,Lee,Aarav.Lee209@example.com,UK,2024-05-07,corporate
+C10210,Kenji,Müller,Kenji.Müller210@example.com,India,2023-12-26,consumer
+C10211,Ana,Garcia,Ana.Garcia211@example.com,GB,2024-03-13,corporate
+C10212,Lucas,Dubois,  LUCAS.DUBOIS212@EXAMPLE.COM ,Canada,2024-04-16,corporate
+C10213,Chloe,Patel,Chloe.Patel213@example.com,France,2025-04-12,consumer
+C10214,Emma,Dubois,Emma.Dubois214@example.com,France,2024-07-25,corporate
+C10215,Omar,Brown,Omar.Brown215@example.com,Canada,2023-05-21,corporate
+C10216,liam,Garcia,Liam.Garcia216@example.com,France,2023-08-30,consumer
+C10217,Ravi,Khan,Ravi.Khan217@example.com,U.S.,2025-03-04,Small Business
+C10218,ravi,Lee,  RAVI.LEE218@EXAMPLE.COM ,fr,2024-06-26,corporate
+C10219,Noah,Müller,Noah.Müller219@example.com,india ,2024-03-20,Small Business
+C10220,Lucas,Garcia,Lucas.Garcia220@example.com,CA,2024-06-19,consumer
+C10221,Aarav,Sharma,Aarav.Sharma221@example.com,Germany,2023-01-11,Small Business
+C10222,Ravi,Müller,Ravi.Müller222@example.com,France,2025-02-01,Consumer
+C10223,Priya,Garcia,Priya.Garcia223@example.com,deutschland,2024-01-08,corporate
+C10224,Chloe,Smith,Chloe.Smith224@example.com,united kingdom,2025-08-20,consumer
+C10225,Priya,Lee,Priya.Lee225@example.com,U.S.,2024-08-08,corporate
+C10226,Kenji,Patel,Kenji.Patel226@example.com,india ,2024-09-24,Consumer
+C10227,chloe,Müller,Chloe.Müller227@example.com,India,2024-11-23,Small Business
+C10228,Noah,Smith,Noah.Smith228@example.com,Germany,2023-07-19,Small Business
+C10229,Ravi,Smith,Ravi.Smith229@example.com,Canada,2024-06-11,consumer
+C10230,Ravi,Smith,Ravi.Smith230@example.com,CA,2025-05-14,Consumer
+C10231,Chloe,Silva,Chloe.Silva231@example.com,GB,2023-03-11,consumer
+C10232,Zoe,Tanaka,Zoe.Tanaka232@example.com,DE,2024-02-17,consumer
+C10233,Chloe,Rossi,  CHLOE.ROSSI233@EXAMPLE.COM ,fr,2023-02-07,consumer
+C10234,Aarav,Müller,Aarav.Müller234@example.com,fr,2023-08-31,corporate
+C10235,Ana,Smith,Ana.Smith235@example.com,united kingdom,2025-03-07,Small Business
+C10236,Noah,Silva,Noah.Silva236@example.com,US,2024-08-01,Small Business
+C10237,Liam,Khan,Liam.Khan237@example.com,Canada,2024-12-10,consumer
+C10238,Lucas,Smith,Lucas.Smith238@example.com,united kingdom,2024-05-08,Small Business
+C10239,Priya,Brown,Priya.Brown239@example.com,United States,2024-08-22,corporate
+C10240,Zoe,Lee,Zoe.Lee240@example.com,DE,2025-05-13,Small Business
+C10241,Noah,Lee,Noah.Lee241@example.com,india ,2024-11-26,consumer
+C10242,chloe,Rossi,Chloe.Rossi242@example.com,U.S.,2023-07-17,Consumer
+C10243,Chloe,Silva,Chloe.Silva243@example.com,UK,2025-02-15,consumer
+C10244,zoe,Lee,Zoe.Lee244@example.com,UK,2023-07-31,consumer
+C10245,Zoe,Patel,Zoe.Patel245@example.com,IN,2025-08-14,Small Business
+C10246,Aarav,Brown,Aarav.Brown246@example.com,UK,2025-05-25,corporate
+C10247,Liam,Brown,Liam.Brown247@example.com,Canada,2024-07-01,corporate
+C10248,Ravi,Lee,Ravi.Lee248@example.com,IN,2024-05-29,corporate
+C10249,Chloe,Lee,Chloe.Lee249@example.com,U.S.,2023-02-04,consumer
+C10250,Lucas,Patel,Lucas.Patel250@example.com,india ,2023-12-14,consumer
+C10251,Chloe,Rossi,Chloe.Rossi251@example.com,US,2023-10-06,consumer
+C10252,Kenji,Dubois,Kenji.Dubois252@example.com,France,2023-12-02,Small Business
+C10253,Chloe,Müller,Chloe.Müller253@example.com,india ,2025-08-05,consumer
+C10254,Chloe,Patel,Chloe.Patel254@example.com,DE,2024-12-28,corporate
+C10255,Sofia,Patel,Sofia.Patel255@example.com,india ,2023-11-10,Small Business
+C10256,Emma,Dubois,Emma.Dubois256@example.com,deutschland,2023-03-22,corporate
+C10257,Chloe,Sharma,Chloe.Sharma257@example.com,Germany,2025-08-11,consumer
+C10258,Aarav,Lee,Aarav.Lee258@example.com,Germany,2025-01-05,Small Business
+C10259,Ana,Smith,Ana.Smith259@example.com,U.S.,2024-09-26,consumer
+C10260,Priya,Garcia,Priya.Garcia260@example.com,usa,2024-04-02,Small Business
+C10261,Kenji,Müller,Kenji.Müller261@example.com,UK,2023-10-26,Consumer
+C10262,Emma,Garcia,Emma.Garcia262@example.com,United States,2023-06-27,corporate
+C10263,Ana,Silva,Ana.Silva263@example.com,U.S.,2024-11-25,corporate
+C10264,Noah,Sharma,Noah.Sharma264@example.com,fr,2024-06-11,consumer
+C10265,Maya,Brown,Maya.Brown265@example.com,deutschland,2025-04-11,consumer
+C10266,Omar,Smith,Omar.Smith266@example.com,deutschland,2025-03-28,Small Business
+C10267,Maya,Rossi,Maya.Rossi267@example.com,U.S.,2023-09-18,corporate
+C10268,Ana,Khan,Ana.Khan268@example.com,deutschland,2024-07-10,consumer
+C10269,maya,Sharma,Maya.Sharma269@example.com,GB,2024-10-06,Consumer
+C10270,Ravi,Sharma,Ravi.Sharma270@example.com,Germany,2023-02-05,consumer
+C10271,Lucas,Dubois,Lucas.Dubois271@example.com,IN,2024-02-14,corporate
+C10272,Ana,Garcia,Ana.Garcia272@example.com,DE,2023-12-12,Small Business
+C10273,Liam,Silva,Liam.Silva273@example.com,United States,2024-03-02,Small Business
+C10274,Maya,Garcia,Maya.Garcia274@example.com,France,2025-01-03,corporate
+C10275,Maya,Silva,Maya.Silva275@example.com,united kingdom,2025-04-23,corporate
+C10276,Priya,Khan,Priya.Khan276@example.com,DE,2024-08-02,Consumer
+C10277,Noah,Silva,Noah.Silva277@example.com,usa,2025-09-15,corporate
+C10278,Liam,Silva,Liam.Silva278@example.com,Canada,2024-04-18,consumer
+C10279,Chloe,Brown,Chloe.Brown279@example.com,Germany,2023-12-17,consumer
+C10280,Emma,Sharma,Emma.Sharma280@example.com,fr,2024-04-05,Consumer
+C10281,Emma,Garcia,Emma.Garcia281@example.com,U.S.,2024-01-29,Consumer
+C10282,Sofia,Silva,Sofia.Silva282@example.com,Canada,2023-06-27,consumer
+C10283,Zoe,Smith,Zoe.Smith283@example.com,india ,2024-06-07,corporate
+C10284,Ravi,Patel,Ravi.Patel284@example.com,DE,2024-10-17,Small Business
+C10285,Sofia,Tanaka,Sofia.Tanaka285@example.com,France,2024-10-04,Small Business
+C10286,Omar,Smith,Omar.Smith286@example.com,CA,2025-04-24,Small Business
+C10287,noah,Silva,Noah.Silva287@example.com,Canada,2024-08-25,Consumer
+C10288,Ana,Sharma,Ana.Sharma288@example.com,india ,2025-01-21,corporate
+C10289,Liam,Rossi,Liam.Rossi289@example.com,DE,2024-03-11,consumer
+C10290,Maya,Silva,Maya.Silva290@example.com,Germany,2023-04-08,corporate
+C10291,Sofia,Silva,Sofia.Silva291@example.com,India,2025-08-04,Consumer
+C10292,Ana,Silva,Ana.Silva292@example.com,Germany,2025-07-28,Small Business
+C10293,Sofia,Garcia,Sofia.Garcia293@example.com,Germany,2024-04-02,corporate
+C10294,Lucas,Brown,Lucas.Brown294@example.com,india ,2024-10-15,consumer
+C10295,Ravi,Silva,Ravi.Silva295@example.com,UK,2023-07-09,consumer
+C10296,Zoe,Brown,Zoe.Brown296@example.com,India,2023-02-07,consumer
+C10297,Liam,Lee,Liam.Lee297@example.com,Canada,2024-09-03,Consumer
+C10298,Lucas,Rossi,Lucas.Rossi298@example.com,CA,2023-12-23,Small Business
+C10299,Aarav,Sharma,Aarav.Sharma299@example.com,India,2023-06-23,consumer
+C10300,Lucas,Khan,Lucas.Khan300@example.com,Germany,2024-07-09,Small Business
+C10301,Kenji,Brown,Kenji.Brown301@example.com,CA,2024-08-26,consumer
+C10302,Chloe,Silva,Chloe.Silva302@example.com,US,2023-11-15,Consumer
+C10303,Priya,Silva,Priya.Silva303@example.com,deutschland,2025-06-10,Small Business
+C10304,Emma,Brown,Emma.Brown304@example.com,UK,2024-08-03,consumer
+C10305,noah,Rossi,Noah.Rossi305@example.com,India,2025-08-10,consumer
+C10306,Sofia,Dubois,Sofia.Dubois306@example.com,usa,2024-10-13,Consumer
+C10307,Chloe,Dubois,Chloe.Dubois307@example.com,India,2024-11-11,Consumer
+C10308,Lucas,Silva,Lucas.Silva308@example.com,united kingdom,2025-05-11,Small Business
+C10309,Sofia,Rossi,Sofia.Rossi309@example.com,CA,2024-08-17,consumer
+C10310,zoe,Rossi,Zoe.Rossi310@example.com,deutschland,2025-04-18,corporate
+C10311,Ravi,Sharma,Ravi.Sharma311@example.com,united kingdom,2024-07-14,Consumer
+C10312,Liam,Khan,Liam.Khan312@example.com,France,2024-01-04,consumer
+C10313,Kenji,Rossi,Kenji.Rossi313@example.com,Canada,2023-07-22,corporate
+C10314,Ana,Brown,Ana.Brown314@example.com,DE,2023-02-14,Small Business
+C10315,Noah,Müller,Noah.Müller315@example.com,United States,2025-07-25,corporate
+C10316,Emma,Rossi,Emma.Rossi316@example.com,united kingdom,2023-05-14,Consumer
+C10317,Noah,Brown,Noah.Brown317@example.com,India,2025-01-21,Consumer
+C10318,Ana,Patel,Ana.Patel318@example.com,US,2023-05-13,Consumer
+C10319,Ana,Brown,Ana.Brown319@example.com,India,2025-04-26,Small Business
+C10320,Priya,Patel,Priya.Patel320@example.com,Canada,2024-05-22,Small Business
+C10321,Sofia,Müller,Sofia.Müller321@example.com,U.S.,2024-01-29,consumer
+C10322,Noah,Garcia,Noah.Garcia322@example.com,France,2024-08-25,Small Business
+C10323,Lucas,Müller,Lucas.Müller323@example.com,Germany,2025-09-17,Consumer
+C10324,Noah,Rossi,  NOAH.ROSSI324@EXAMPLE.COM ,France,2025-08-09,Consumer
+C10325,Maya,Rossi,Maya.Rossi325@example.com,usa,2024-10-08,Consumer
+C10326,Chloe,Sharma,Chloe.Sharma326@example.com,United States,2023-05-25,Small Business
+C10327,Aarav,Tanaka,Aarav.Tanaka327@example.com,CA,2024-05-31,corporate
+C10328,Noah,Tanaka,Noah.Tanaka328@example.com,DE,2024-03-27,Consumer
+C10329,Chloe,Sharma,Chloe.Sharma329@example.com,Canada,2024-01-18,Consumer
+C10330,Emma,Smith,Emma.Smith330@example.com,DE,2023-02-17,Small Business
+C10331,Lucas,Brown,Lucas.Brown331@example.com,DE,2023-03-14,corporate
+C10332,Omar,Dubois,Omar.Dubois332@example.com,GB,2024-11-10,consumer
+C10333,Sofia,Lee,Sofia.Lee333@example.com,GB,2025-04-29,corporate
+C10334,Emma,Dubois,Emma.Dubois334@example.com,GB,2024-11-14,Small Business
+C10335,Kenji,Smith,Kenji.Smith335@example.com,fr,2023-05-19,Small Business
+C10336,Kenji,Tanaka,Kenji.Tanaka336@example.com,GB,2025-08-19,corporate
+C10337,Emma,Dubois,Emma.Dubois337@example.com,France,2023-11-01,corporate
+C10338,Kenji,Garcia,Kenji.Garcia338@example.com,usa,2023-12-09,Consumer
+C10339,Liam,Lee,Liam.Lee339@example.com,deutschland,2023-03-09,Consumer
+C10340,Sofia,Brown,Sofia.Brown340@example.com,GB,2023-12-12,corporate
+C10341,Aarav,Smith,Aarav.Smith341@example.com,Germany,2024-05-17,Small Business
+C10342,Kenji,Tanaka,Kenji.Tanaka342@example.com,india ,2023-04-12,consumer
+C10343,Lucas,Patel,Lucas.Patel343@example.com,India,2024-05-08,Consumer
+C10344,Aarav,Patel,Aarav.Patel344@example.com,United States,2024-01-13,corporate
+C10345,omar,Tanaka,Omar.Tanaka345@example.com,US,2025-04-19,Consumer
+C10346,Zoe,Silva,Zoe.Silva346@example.com,GB,2023-02-24,Consumer
+C10347,Chloe,Garcia,Chloe.Garcia347@example.com,DE,2023-12-18,Consumer
+C10348,Lucas,Silva,Lucas.Silva348@example.com,DE,2023-11-14,Small Business
+C10349,Lucas,Rossi,Lucas.Rossi349@example.com,India,2024-11-07,Consumer
+C10350,Ravi,Sharma,Ravi.Sharma350@example.com,France,2025-07-24,Consumer
+C10351,Omar,Khan,Omar.Khan351@example.com,India,2025-01-17,Consumer
+C10352,Sofia,Patel,Sofia.Patel352@example.com,CA,2023-10-13,consumer
+C10353,Aarav,Silva,Aarav.Silva353@example.com,IN,2024-07-24,Consumer
+C10354,Omar,Patel,Omar.Patel354@example.com,usa,2025-07-01,Small Business
+C10355,Sofia,Garcia,Sofia.Garcia355@example.com,deutschland,2023-02-20,consumer
+C10356,Zoe,Lee,Zoe.Lee356@example.com,india ,2023-03-08,corporate
+C10357,Chloe,Lee,Chloe.Lee357@example.com,United States,2023-12-16,consumer
+C10358,Emma,Müller,Emma.Müller358@example.com,France,2023-05-25,Small Business
+C10359,Emma,Silva,Emma.Silva359@example.com,India,2025-05-01,consumer
+C10360,Chloe,Tanaka,Chloe.Tanaka360@example.com,DE,2025-04-04,Small Business
+C10361,Omar,Sharma,Omar.Sharma361@example.com,india ,2025-09-03,Consumer
+C10362,aarav,Patel,Aarav.Patel362@example.com,Canada,2025-09-17,corporate
+C10363,Chloe,Rossi,Chloe.Rossi363@example.com,IN,2023-11-03,corporate
+C10364,Lucas,Sharma,Lucas.Sharma364@example.com,fr,2024-05-28,consumer
+C10365,Ana,Tanaka,Ana.Tanaka365@example.com,india ,2023-02-09,corporate
+C10366,Emma,Brown,Emma.Brown366@example.com,U.S.,2024-07-09,consumer
+C10367,Aarav,Tanaka,Aarav.Tanaka367@example.com,india ,2024-01-02,Small Business
+C10368,Aarav,Müller,Aarav.Müller368@example.com,fr,2024-06-17,consumer
+C10369,Liam,Brown,Liam.Brown369@example.com,usa,2024-01-21,consumer
+C10370,Chloe,Tanaka,  CHLOE.TANAKA370@EXAMPLE.COM ,France,2025-09-10,Consumer
+C10371,Ravi,Sharma,Ravi.Sharma371@example.com,CA,2025-08-20,consumer
+C10372,Chloe,Rossi,Chloe.Rossi372@example.com,IN,2023-06-16,corporate
+C10373,Emma,Silva,Emma.Silva373@example.com,US,2024-08-13,Small Business
+C10374,omar,Garcia,Omar.Garcia374@example.com,IN,2023-05-06,Small Business
+C10375,Noah,Sharma,Noah.Sharma375@example.com,India,2025-03-06,Consumer
+C10376,Liam,Müller,Liam.Müller376@example.com,Germany,2023-04-20,consumer
+C10377,Ravi,Rossi,Ravi.Rossi377@example.com,DE,2023-03-03,Consumer
+C10378,Lucas,Brown,Lucas.Brown378@example.com,United States,2024-01-10,Small Business
+C10379,Ana,Khan,Ana.Khan379@example.com,DE,2024-05-21,Consumer
+C10380,Chloe,Dubois,Chloe.Dubois380@example.com,fr,2024-03-23,consumer
+C10381,Sofia,Sharma,Sofia.Sharma381@example.com,Canada,2024-01-15,Small Business
+C10382,Priya,Patel,Priya.Patel382@example.com,U.S.,2024-01-21,Consumer
+C10383,Zoe,Patel,Zoe.Patel383@example.com,Germany,2024-04-09,Consumer
+C10384,Emma,Sharma,Emma.Sharma384@example.com,fr,2024-02-29,consumer
+C10385,Liam,Garcia,Liam.Garcia385@example.com,IN,2025-02-14,corporate
+C10386,Omar,Lee,Omar.Lee386@example.com,US,2024-06-13,consumer
+C10387,Sofia,Khan,Sofia.Khan387@example.com,GB,2024-11-22,corporate
+C10388,Omar,Dubois,Omar.Dubois388@example.com,DE,2025-04-27,consumer
+C10389,Ana,Rossi,Ana.Rossi389@example.com,fr,2025-02-20,Small Business
+C10390,Chloe,Patel,Chloe.Patel390@example.com,France,2024-06-26,consumer
+C10391,Aarav,Khan,Aarav.Khan391@example.com,DE,2023-09-19,consumer
+C10392,Lucas,Müller,  LUCAS.MÜLLER392@EXAMPLE.COM ,France,2024-12-01,corporate
+C10393,liam,Patel,Liam.Patel393@example.com,India,2023-08-16,Small Business
+C10394,Emma,Müller,Emma.Müller394@example.com,fr,2025-07-06,Small Business
+C10395,Kenji,Brown,Kenji.Brown395@example.com,US,2024-08-16,consumer
+C10396,Ana,Garcia,Ana.Garcia396@example.com,CA,2023-05-31,Consumer
+C10397,Priya,Dubois,Priya.Dubois397@example.com,india ,2024-08-27,consumer
+C10398,Maya,Patel,Maya.Patel398@example.com,U.S.,2023-10-13,Consumer
+C10399,Maya,Müller,Maya.Müller399@example.com,UK,2023-02-26,Small Business
+C10354,Omar,Patel,Omar.Patel354@example.com,usa,2025-07-01,Corporate
+C10227,chloe,Müller,Chloe.Müller227@example.com,India,2024-11-23,Corporate
+C10042,Omar,Lee,Omar.Lee42@example.com,GB,2024-03-29,Corporate
+C10350,Ravi,Sharma,Ravi.Sharma350@example.com,France,2025-07-24,Corporate
+C10075,Zoe,Dubois,Zoe.Dubois75@example.com,DE,2025-09-04,Corporate
+C10151,Ana,Silva,Ana.Silva151@example.com,usa,2024-12-18,Corporate
+C10060,Chloe,Dubois,Chloe.Dubois60@example.com,UK,2025-07-01,Corporate
+C10046,Priya,Smith,Priya.Smith46@example.com,United States,2024-11-02,Corporate
+C10070,maya,Khan,Maya.Khan70@example.com,india ,2023-12-02,Corporate
+C10109,kenji,Lee,Kenji.Lee109@example.com,US,2023-04-09,Corporate

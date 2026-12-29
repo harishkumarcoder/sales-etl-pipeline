@@ -1,0 +1,34 @@
+version: 2
+updates:
+  # Python dependencies (pyproject.toml + the pinned requirements*.txt lockfiles)
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 10
+    labels: [dependencies, python]
+    groups:
+      dev-tools:
+        patterns: [pytest*, ruff, sqlfluff, bandit, pip-audit, pip-tools, pre-commit]
+
+  # SHA-pinned GitHub Actions in .github/workflows
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    labels: [dependencies, ci]
+
+  # Base image in Dockerfile
+  - package-ecosystem: docker
+    directory: /
+    schedule:
+      interval: weekly
+    labels: [dependencies, docker]
+
+  # Service images in docker-compose.yml (postgres, prefect, python)
+  - package-ecosystem: docker-compose
+    directory: /
+    schedule:
+      interval: weekly
+    labels: [dependencies, docker]
