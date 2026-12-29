@@ -80,7 +80,7 @@ docstring-parser==0.18.0
     # via cyclopts
 exceptiongroup==1.3.2
     # via prefect
-fastapi==0.165.2
+fastapi==0.168.5
     # via prefect
 fsspec==2026.9.0
     # via prefect
