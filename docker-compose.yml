@@ -35,7 +35,7 @@ services:
 
   prefect-server:
     # Scheduler + UI (http://localhost:4200). Keep the tag in step with the installed prefect client.
-    image: prefecthq/prefect:3.9.9-python3.12
+    image: prefecthq/prefect:3.9.10.dev2-python3.12
     container_name: prefect_server
     command: prefect server start --host 0.0.0.0
     environment:
