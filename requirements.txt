@@ -199,7 +199,7 @@ pygments==2.21.1
     # via
     #   rich
     #   rich-rst
-python-dateutil==2.9.0.post0
+python-dateutil==4.0.0
     # via
     #   dateparser
     #   pandas
