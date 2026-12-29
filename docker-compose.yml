@@ -19,7 +19,7 @@ services:
       retries: 10
 
   sales-api:
-    image: python:3.12-slim
+    image: python:3.15-slim
     container_name: sales_mock_api
     working_dir: /app
     command: python server.py
