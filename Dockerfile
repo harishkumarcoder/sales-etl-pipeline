@@ -1,5 +1,5 @@
 # Production image for the pipeline: `docker run --env-file .env sales-etl run|serve|validate`
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
